@@ -1,102 +1,221 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#54208b">
+  <meta name="theme-color" content="#031B4E">
   <title>Sea Vibes Cafe</title>
+
   <style>
     * { box-sizing: border-box; }
+
     body {
       margin: 0;
       min-height: 100vh;
       font-family: Arial, Helvetica, sans-serif;
       color: #fff;
-      background: linear-gradient(155deg, #74149a 0%, #422078 43%, #214c83 72%, #087d83 100%);
+      background: #031B4E;
       display: flex;
       justify-content: center;
       padding: 42px 18px 34px;
     }
-    main { width: 100%; max-width: 620px; text-align: center; }
+
+    main {
+      width: 100%;
+      max-width: 620px;
+      text-align: center;
+    }
+
     .logo {
-      width: 184px; height: 184px; margin: 28px auto 22px;
-      border-radius: 50%; border: 6px solid rgba(255,255,255,.28);
+      width: 184px;
+      height: 184px;
+      margin: 28px auto 22px;
+      border-radius: 50%;
+      border: 6px solid rgba(255,255,255,.28);
       background: rgba(255,255,255,.10);
-      display: grid; place-items: center;
-      font-size: 54px; font-weight: 700; letter-spacing: 2px;
+      display: grid;
+      place-items: center;
+      font-size: 54px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #fff;
       box-shadow: 0 8px 28px rgba(0,0,0,.08);
     }
-    h1 { font-size: clamp(27px, 6vw, 38px); margin: 0 0 48px; font-weight: 750; }
-    .links { display: grid; gap: 22px; }
+
+    h1 {
+      font-size: clamp(27px, 6vw, 38px);
+      margin: 0 0 48px;
+      font-weight: 750;
+      color: #fff;
+    }
+
+    .links {
+      display: grid;
+      gap: 22px;
+    }
+
     a.link {
-      min-height: 126px; padding: 20px 24px;
-      display: flex; align-items: center; gap: 22px;
-      text-align: left; text-decoration: none; color: #fff;
-      border: 1px solid rgba(255,255,255,.22);
+      min-height: 126px;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      text-align: left;
+      text-decoration: none;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,.35);
       border-radius: 30px;
-      background: rgba(255,255,255,.13);
+      background: rgba(255,255,255,.10);
       box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
       transition: transform .15s ease, background .15s ease;
       backdrop-filter: blur(8px);
     }
-    a.link:active { transform: scale(.985); background: rgba(255,255,255,.2); }
-    .icon {
-      width: 78px; height: 78px; flex: 0 0 78px;
-      display: grid; place-items: center; border-radius: 23px;
-      background: #fff; color: #28243b; font-size: 37px; font-weight: 700;
+
+    a.link:active {
+      transform: scale(.985);
+      background: rgba(255,255,255,.20);
     }
-    .icon.menu { color: #54208b; }
+
+    .icon {
+      width: 78px;
+      height: 78px;
+      flex: 0 0 78px;
+      display: grid;
+      place-items: center;
+      border-radius: 23px;
+      background: #fff;
+      color: #031B4E;
+      font-size: 37px;
+      font-weight: 700;
+    }
+
+    .icon.menu { color: #031B4E; }
     .icon.facebook { color: #1877f2; }
     .icon.instagram { color: #d62976; }
     .icon.tiktok { color: #111; }
-    .details { min-width: 0; flex: 1; }
-    .label { display: block; font-size: 27px; font-weight: 700; margin-bottom: 7px; }
-    .domain { display: block; font-size: 19px; color: rgba(255,255,255,.68); overflow-wrap: anywhere; }
-    .arrow { font-size: 39px; color: rgba(255,255,255,.58); padding-left: 5px; }
-    .footer { margin: 58px 0 0; color: rgba(255,255,255,.62); font-size: 15px; line-height: 1.6; }
+
+    .details {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .label {
+      display: block;
+      font-size: 27px;
+      font-weight: 700;
+      margin-bottom: 7px;
+      color: #fff;
+    }
+
+    .domain {
+      display: block;
+      font-size: 19px;
+      color: #fff;
+      overflow-wrap: anywhere;
+    }
+
+    .arrow {
+      font-size: 39px;
+      color: #fff;
+      padding-left: 5px;
+    }
+
+    .footer {
+      margin: 58px 0 0;
+      color: #fff;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
     @media (max-width: 430px) {
-      body { padding: 24px 18px 28px; }
-      .logo { width: 158px; height: 158px; font-size: 47px; margin-top: 20px; }
+      body {
+        padding: 24px 18px 28px;
+      }
+
+      .logo {
+        width: 158px;
+        height: 158px;
+        font-size: 47px;
+        margin-top: 20px;
+      }
+
       h1 { margin-bottom: 38px; }
-      a.link { min-height: 104px; padding: 16px 17px; gap: 16px; border-radius: 25px; }
-      .icon { width: 66px; height: 66px; flex-basis: 66px; border-radius: 19px; font-size: 31px; }
+
+      a.link {
+        min-height: 104px;
+        padding: 16px 17px;
+        gap: 16px;
+        border-radius: 25px;
+      }
+
+      .icon {
+        width: 66px;
+        height: 66px;
+        flex-basis: 66px;
+        border-radius: 19px;
+        font-size: 31px;
+      }
+
       .label { font-size: 22px; }
       .domain { font-size: 15px; }
       .arrow { font-size: 32px; }
     }
   </style>
 </head>
+
 <body>
   <main>
+
     <div class="logo" aria-label="Sea Vibes Cafe logo">SV</div>
+
     <h1>Sea Vibes Cafe</h1>
 
     <section class="links" aria-label="Sea Vibes Cafe links">
+
       <a class="link" href="https://sites.google.com/view/seavibescafe?usp=sharing" target="_blank" rel="noopener noreferrer">
         <span class="icon menu">☰</span>
-        <span class="details"><span class="label">Menu</span><span class="domain">View our menu</span></span>
+        <span class="details">
+          <span class="label">Menu</span>
+          <span class="domain">View our menu</span>
+        </span>
         <span class="arrow">↗</span>
       </a>
 
       <a class="link" href="https://www.facebook.com/profile.php?id=61564470863816&mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer">
         <span class="icon facebook">f</span>
-        <span class="details"><span class="label">Facebook</span><span class="domain">facebook.com</span></span>
+        <span class="details">
+          <span class="label">Facebook</span>
+          <span class="domain">facebook.com</span>
+        </span>
         <span class="arrow">↗</span>
       </a>
 
       <a class="link" href="https://www.instagram.com/seavibes_cafe?srtk=a292Ymh2NjJhejIw&utm_source=qr" target="_blank" rel="noopener noreferrer">
         <span class="icon instagram">◎</span>
-        <span class="details"><span class="label">Instagram</span><span class="domain">instagram.com</span></span>
+        <span class="details">
+          <span class="label">Instagram</span>
+          <span class="domain">instagram.com</span>
+        </span>
         <span class="arrow">↗</span>
       </a>
 
       <a class="link" href="https://www.tiktok.com/@seavibes.cafe?_r=1&_d=e03d03510a5edk&sec_uid=MS4wLjABAAAAcGG1CkAhaHQBxhJfvlGRAXkblrwK3N6ElEJRwQ_U3Gz7TCf-H8" target="_blank" rel="noopener noreferrer">
         <span class="icon tiktok">♪</span>
-        <span class="details"><span class="label">TikTok</span><span class="domain">tiktok.com</span></span>
+        <span class="details">
+          <span class="label">TikTok</span>
+          <span class="domain">tiktok.com</span>
+        </span>
         <span class="arrow">↗</span>
       </a>
+
     </section>
-    <p class="footer">Sea Vibes Cafe<br>All your links in one place</p>
+
+    <p class="footer">
+      Sea Vibes Cafe<br>
+      All your links in one place
+    </p>
+
   </main>
 </body>
 </html>
